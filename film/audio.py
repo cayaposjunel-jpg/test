@@ -266,7 +266,7 @@ for ch in range(2):
     mix[:, ch] += fftconvolve(wet[:, ch], ir)[:N] * 0.7
 mix = filt(mix.T, lo=28).T
 level = np.percentile(np.abs(mix), 99.5)
-mix = np.tanh(mix / level * 0.85) * 0.92
+mix = np.tanh(mix / level * 0.85) * 0.62  # headroom for AAC peaks
 fade = np.minimum(1, np.minimum(tt(DUR) / 0.25, (DUR - tt(DUR)) / 0.9)).clip(0)
 mix *= fade[:, None]
 
