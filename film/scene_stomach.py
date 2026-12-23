@@ -187,7 +187,7 @@ class Stomach:
             o.scale = (max(0.001, size),) * 3
 
         swing = keys(t, [(-0.3, -0.55), (4.0, 0.0), (10.3, 0.55)])
-        dist = keys(t, [(-0.3, 9.4), (3.0, 7.6), (7.0, 6.9), (10.3, 5.6)])
+        dist = keys(t, [(-0.3, 8.2), (3.0, 7.5), (7.0, 6.9), (10.3, 5.6)])
         high = keys(t, [(-0.3, 3.4), (3.5, 2.2), (7.0, 2.9), (10.3, 1.9)])
         tgt = Vector((0, 0.2, keys(t, [(0, -0.3), (3.0, -0.8), (10, -1.05)])))
         eye = tgt + Vector((math.sin(swing) * dist, -math.cos(swing) * dist, high))
